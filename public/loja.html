@@ -738,7 +738,7 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Alluri · Todos os direitos reservados</span>
+      <span id="secretAdmin" style="color:var(--text);font-size:.8rem;letter-spacing:.06em;font-weight:500;padding:.4rem 0;cursor:default;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent">© 2026 Alluri · Todos os direitos reservados</span>
       <span>Pagamento seguro via Mercado Pago</span>
     </div>
   </footer>
@@ -2504,6 +2504,19 @@ fetchAndCacheProducts().then(()=>{
 // Acesso admin via URL: loja.html#admin-alluri
 if(window.location.hash === '#admin-alluri') enterAdmin();
 window.addEventListener('hashchange',()=>{ if(window.location.hash==='#admin-alluri') enterAdmin(); });
+
+// Acesso escondido: 5 toques seguidos no "© 2026 Alluri" do rodapé
+(function(){
+  const el=document.getElementById('secretAdmin');
+  if(!el) return;
+  let taps=0, timer=null;
+  el.addEventListener('click',()=>{
+    taps++;
+    clearTimeout(timer);
+    timer=setTimeout(()=>{ taps=0; },1500);
+    if(taps>=5){ taps=0; clearTimeout(timer); window.scrollTo({top:0}); enterAdmin(); }
+  });
+})();
 </script>
 </body>
 </html>
