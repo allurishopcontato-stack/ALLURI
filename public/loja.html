@@ -521,6 +521,17 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
 .confirm-actions{display:flex;gap:.6rem}
 .confirm-actions .btn{flex:1}
 
+/* Valores em dinheiro: fonte sem serifa e algarismos de altura igual */
+.kpi-value,.sum-card b,.stat-value,.receivable b,.pay-info b,.order-total,.cart-total-value{font-family:'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em;font-weight:500;line-height:1.1}
+.kpi-value,.kpi-profit .kpi-value{font-size:clamp(1.7rem,2.6vw,2.15rem)}
+.kpi-profit .kpi-value{font-weight:600}
+.sum-card b{font-size:clamp(1.45rem,2.2vw,1.8rem)}
+.stat-value{font-size:1.8rem}
+.receivable b{font-size:1.6rem}
+.pay-info b{font-size:1.9rem}
+.order-total{font-size:1.2rem}
+.cart-total-value{font-size:1.35rem;font-weight:600}
+
 /* Mobile do painel */
 .adm-bnav,.adm-fab{display:none}
 
@@ -551,8 +562,8 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
 
   .kpis{gap:.7rem;margin:1rem 0}
   .kpi{padding:1.1rem 1.15rem}
-  .kpi-value{font-size:1.75rem}
-  .kpi-profit .kpi-value{font-size:2.6rem}
+  .kpi-value{font-size:1.4rem}
+  .kpi-profit .kpi-value{font-size:2rem}
   .sum-cards{grid-template-columns:1fr 1fr;gap:.7rem}
   .sum-cards .sum-card:first-child{grid-column:1/-1}
   .sum-card{padding:1rem 1.1rem}
