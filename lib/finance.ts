@@ -13,7 +13,7 @@ const headers = {
   Prefer: 'return=representation',
 }
 
-export type Table = 'sales' | 'debts'
+export type Table = 'sales' | 'debts' | 'withdrawals'
 
 // ─── Validação (nunca confiar no que vem do navegador) ─────────────
 
@@ -83,6 +83,21 @@ export function sanitizeDebt(b: Record<string, unknown>) {
   }
 }
 
+export const PARTNERS = ['brenda', 'anna']
+
+export function sanitizeWithdrawal(b: Record<string, unknown>) {
+  const partner = str(b.partner, 20).toLowerCase()
+  if (!PARTNERS.includes(partner)) throw new ValidationError('Escolha a sócia.')
+  const amount = money(b.amount)
+  if (!amount) throw new ValidationError('Informe o valor da retirada.')
+  return {
+    partner,
+    amount,
+    withdrawal_date: date(b.withdrawal_date) ?? today(),
+    notes: str(b.notes, 1000),
+  }
+}
+
 export function parseId(raw: string): number {
   const id = Number(raw)
   if (!Number.isInteger(id) || id <= 0) throw new ValidationError('ID inválido.')
@@ -94,6 +109,7 @@ export function parseId(raw: string): number {
 const ORDER: Record<Table, string> = {
   sales: 'sale_date.desc,id.desc',
   debts: 'id.desc',
+  withdrawals: 'withdrawal_date.desc,id.desc',
 }
 
 class SupabaseError extends Error {}

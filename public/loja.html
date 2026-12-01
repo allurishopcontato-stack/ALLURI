@@ -521,6 +521,47 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
 .confirm-actions{display:flex;gap:.6rem}
 .confirm-actions .btn{flex:1}
 
+/* Divisão de lucros */
+.seg{display:inline-flex;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:1.2rem;gap:2px}
+.seg button{border:none;background:none;padding:.6rem 1.15rem;border-radius:9px;font-size:.86rem;color:var(--text);cursor:pointer;font-weight:500;min-height:40px;transition:all .15s}
+.seg button.active{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(31,20,22,.1)}
+.profit-base{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 1.5rem;margin-bottom:1rem}
+.profit-base small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem;font-weight:500}
+.profit-base b{display:block;font-family:'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;font-size:clamp(1.7rem,2.6vw,2.15rem);font-weight:600;color:var(--green);letter-spacing:-.02em;line-height:1.1}
+.profit-base span{display:block;font-size:.8rem;color:var(--muted);margin-top:.45rem}
+.split-tag{padding:.45rem .85rem;border-radius:999px;background:var(--gold-soft);color:var(--gold);font-size:.8rem;font-weight:600;white-space:nowrap}
+.street-warn{background:var(--amber-soft);border:1px solid #EED9B4;border-radius:12px;padding:.85rem 1.1rem;margin-bottom:1rem;font-size:.86rem;color:#6B4710;line-height:1.55}
+.partners{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.partner{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem 1.5rem;display:flex;flex-direction:column;gap:1rem}
+.partner-head{display:flex;align-items:center;gap:.8rem}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--crimson-soft);color:var(--crimson);display:inline-flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;flex-shrink:0}
+.partner:nth-child(2) .avatar{background:var(--gold-soft);color:var(--gold)}
+.partner-name{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:500;color:var(--ink);line-height:1}
+.partner-name small{display:block;font-family:'Jost',sans-serif;font-size:.74rem;color:var(--muted);font-weight:400;margin-top:.25rem}
+.partner-rows{display:flex;flex-direction:column;gap:.1rem;background:var(--ivory);border-radius:12px;padding:.4rem .9rem}
+.partner-rows div{display:flex;justify-content:space-between;align-items:baseline;padding:.45rem 0;font-size:.88rem;color:var(--text)}
+.partner-rows div+div{border-top:1px solid var(--line)}
+.partner-rows b{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.partner-avail small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem;font-weight:500}
+.partner-avail b{display:block;font-family:'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;font-size:clamp(1.9rem,3vw,2.4rem);font-weight:600;color:var(--green);letter-spacing:-.02em;line-height:1.05}
+.partner-avail.neg b{color:var(--red)}
+.partner-avail span{display:block;font-size:.78rem;color:var(--muted);margin-top:.35rem}
+.wd-row{display:flex;align-items:center;gap:.8rem;width:100%;padding:.8rem .2rem;background:none;border:none;border-bottom:1px solid var(--line);text-align:left;cursor:pointer;border-radius:6px}
+.wd-row:last-child{border-bottom:none}
+.wd-row:hover{background:var(--ivory)}
+.wd-row .avatar{width:36px;height:36px;font-size:1.1rem}
+.wd-row.p-anna .avatar{background:var(--gold-soft);color:var(--gold)}
+.wd-main{flex:1;min-width:0}
+.wd-main b{display:block;font-size:.93rem;color:var(--ink);font-weight:500}
+.wd-main span{display:block;font-size:.78rem;color:var(--muted);margin-top:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wd-amt{font-size:.95rem;font-weight:500;color:var(--crimson);font-variant-numeric:tabular-nums;white-space:nowrap}
+.partner-pick{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.partner-pick button{display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border:1px solid var(--line-strong);border-radius:12px;background:var(--paper);font-size:.95rem;color:var(--ink);cursor:pointer;min-height:56px;font-weight:500}
+.partner-pick button .avatar{width:34px;height:34px;font-size:1.05rem}
+.partner-pick button[data-partner=anna] .avatar{background:var(--gold-soft);color:var(--gold)}
+.partner-pick button.active{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.hint.warn{color:var(--red)}
+
 /* Valores em dinheiro: fonte sem serifa e algarismos de altura igual */
 .kpi-value,.sum-card b,.stat-value,.receivable b,.pay-info b,.order-total,.cart-total-value{font-family:'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em;font-weight:500;line-height:1.1}
 .kpi-value,.kpi-profit .kpi-value{font-size:clamp(1.7rem,2.6vw,2.15rem)}
@@ -549,7 +590,7 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
   .adm-mtop img{height:30px}
   .adm-mtop .acts{display:flex;gap:.2rem}
   .adm-mtop .acts button{width:42px;height:42px;border-radius:50%;border:none;background:none;color:var(--ink);font-size:1.2rem;display:flex;align-items:center;justify-content:center;cursor:pointer}
-  .adm-content{padding:1.2rem 1rem 2rem}
+  .adm-content{padding:1.2rem 1rem 6rem}
   .desk-only{display:none!important}
 
   .adm-bnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:.35rem .3rem calc(.35rem + env(safe-area-inset-bottom))}
@@ -569,6 +610,11 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
   .sum-card{padding:1rem 1.1rem}
   .admin-stats{grid-template-columns:1fr 1fr;gap:.7rem}
   .debts-grid,.orders-list{grid-template-columns:1fr}
+  .seg{display:flex;width:100%}
+  .seg button{flex:1;padding:.6rem .5rem}
+  .partners{grid-template-columns:1fr;gap:.8rem}
+  .partner{padding:1.2rem}
+  .profit-base{padding:1.1rem 1.2rem}
   .list-tools .search{max-width:none;flex-basis:100%}
   .panel-head .search{max-width:none;flex-basis:100%}
 
@@ -836,11 +882,37 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
           <div class="page-head">
             <div>
               <p class="eyebrow">Financeiro</p>
-              <h1 class="page-title">Suas vendas</h1>
+              <h1 class="page-title" id="finTitle">Suas vendas</h1>
             </div>
-            <button class="btn btn-primary desk-only" onclick="openSaleSheet()"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Nova venda</button>
+            <button class="btn btn-primary desk-only" onclick="fabAction()"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span id="finHeadLabel">Nova venda</span></button>
           </div>
 
+          <div class="seg" id="finSeg">
+            <button type="button" data-view="vendas" class="active" onclick="setFinView('vendas')">Vendas</button>
+            <button type="button" data-view="socias" onclick="setFinView('socias')">Divisão de lucros</button>
+          </div>
+
+          <!-- ── Divisão de lucros ── -->
+          <div id="finViewPartners" hidden>
+            <div data-setup-w></div>
+            <div class="profit-base panel">
+              <div>
+                <small>Lucro total acumulado</small>
+                <b id="pTotalProfit">R$ 0,00</b>
+                <span id="pTotalSub">de todas as vendas lançadas</span>
+              </div>
+              <div class="split-tag">50% · 50%</div>
+            </div>
+            <div class="street-warn" id="pStreetWarn" hidden></div>
+            <div class="partners" id="partnersCards"></div>
+            <div class="panel">
+              <div class="panel-head"><span class="panel-title">Histórico de retiradas</span></div>
+              <div class="panel-body" id="wdList"></div>
+            </div>
+          </div>
+
+          <!-- ── Vendas ── -->
+          <div id="finViewSales">
           <div class="chips scroll" id="finPeriodChips">
             <button class="chip" data-period="today" onclick="setFinPeriod('today')">Hoje</button>
             <button class="chip" data-period="7d" onclick="setFinPeriod('7d')">7 dias</button>
@@ -888,6 +960,7 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
               </div>
             </div>
           </div>
+          </div><!-- /finViewSales -->
         </section>
 
         <!-- ─────────── NOTINHAS ─────────── -->
@@ -1067,6 +1140,34 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
     <div class="sheet-foot">
       <button class="btn btn-danger" id="dDeleteBtn" onclick="deleteDebt()" hidden aria-label="Excluir notinha"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
       <button class="btn btn-primary" id="dSaveBtn" onclick="saveDebt()">Salvar notinha</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── SHEET: RETIRADA DE SÓCIA ─────────── -->
+<div class="sheet-overlay" id="wdSheet" onclick="if(event.target===this)closeSheet('wdSheet')">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="wdSheetTitle">
+    <div class="sheet-grab"></div>
+    <div class="sheet-head"><h2 id="wdSheetTitle">Nova retirada</h2><button class="sheet-x" onclick="closeSheet('wdSheet')" aria-label="Fechar">✕</button></div>
+    <div class="sheet-body">
+      <div class="fld"><span class="fld-label">Quem está retirando</span>
+        <div class="partner-pick" id="wdPartnerPick">
+          <button type="button" data-partner="brenda" onclick="setWdPartner('brenda')"><span class="avatar">B</span>Brenda</button>
+          <button type="button" data-partner="anna" onclick="setWdPartner('anna')"><span class="avatar">A</span>Anna</button>
+        </div>
+      </div>
+      <div class="pay-info"><small id="wdAvailLabel">Pode retirar</small><b id="wdAvail">R$ 0,00</b></div>
+      <label class="fld"><span>Valor da retirada</span><div class="money"><i>R$</i><input class="inp" id="wdAmount" inputmode="decimal" placeholder="0,00" autocomplete="off" oninput="updateWdHint()"></div></label>
+      <div class="quick" style="margin:-.5rem 0 .4rem">
+        <button type="button" onclick="setWdAmount(1)">Tudo disponível</button><button type="button" onclick="setWdAmount(.5)">Metade</button>
+      </div>
+      <p class="hint" id="wdHint" style="margin-bottom:1rem"></p>
+      <label class="fld"><span>Data</span><input class="inp" id="wdDate" type="date"></label>
+      <label class="fld"><span>Observação <em>(opcional)</em></span><input class="inp" id="wdNotes" placeholder="Ex: Pix para conta pessoal" autocomplete="off"></label>
+    </div>
+    <div class="sheet-foot">
+      <button class="btn btn-danger" id="wdDeleteBtn" onclick="deleteWithdrawal()" hidden aria-label="Excluir retirada"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+      <button class="btn btn-primary" id="wdSaveBtn" onclick="saveWithdrawal()">Salvar retirada</button>
     </div>
   </div>
 </div>
@@ -1587,6 +1688,9 @@ async function openAdminPanel(){
   let tab='financeiro';
   try{ tab=localStorage.getItem('alluri_admin_tab')||'financeiro'; }catch(e){}
   showAdminTab(tab);
+  let fv='vendas';
+  try{ fv=localStorage.getItem('alluri_fin_view')||'vendas'; }catch(e){}
+  setFinView(fv);
   if(!finLoaded) loadFinance().then(()=>{ renderFinance(); renderDebts(); });
 }
 async function doLogin(){
@@ -1616,7 +1720,7 @@ async function doLogin(){
 }
 async function doLogout(){
   try{ await fetch('/api/admin/logout',{method:'POST',credentials:'same-origin'}); }catch(e){}
-  salesCache=[]; debtsCache=[]; finLoaded=false;
+  salesCache=[]; debtsCache=[]; wdCache=[]; finLoaded=false;
   showStore();
 }
 async function enterAdmin(){
@@ -1644,13 +1748,13 @@ function showAdminTab(tab){
   $('admFab').hidden=!['financeiro','notinhas','products'].includes(tab);
   try{ localStorage.setItem('alluri_admin_tab',tab); }catch(e){}
   if(tab==='pedidos') renderOrders();
-  if(tab==='financeiro') renderFinance();
+  if(tab==='financeiro'){ renderFinance(); renderPartners(); }
   if(tab==='notinhas') renderDebts();
   window.scrollTo({top:0});
 }
 
 function fabAction(){
-  if(currentTab==='financeiro') openSaleSheet();
+  if(currentTab==='financeiro'){ if(finView==='socias') openWdSheet(); else openSaleSheet(); }
   else if(currentTab==='notinhas') openDebtSheet();
   else if(currentTab==='products') openProductForm(null);
 }
@@ -1740,6 +1844,14 @@ async function loadFinance(){
     if(e.code==='auth') return;
     finError=e;
   }
+  // Retiradas carregam à parte: se a tabela ainda não existir, vendas e notinhas continuam funcionando
+  try{
+    const w=await api('/api/admin/withdrawals');
+    wdCache=Array.isArray(w)?w:[]; wdError=null;
+  }catch(e){
+    if(e.code==='auth') return;
+    wdError=e;
+  }
   finLoaded=true;
   renderSetupBoxes();
   refreshDatalists();
@@ -1755,8 +1867,164 @@ function renderSetupBoxes(){
       <div style="margin-top:.7rem"><button class="btn btn-ghost btn-sm" onclick="reloadFinance()">Tentar de novo</button></div></div>`;
   }
   document.querySelectorAll('[data-setup]').forEach(el=>el.innerHTML=html);
+  let wHtml='';
+  if(!finError && wdError && wdError.code==='setup'){
+    wHtml=`<div class="setup-box"><b>Falta ativar as retiradas.</b><br>
+      No Supabase, abra <b>SQL Editor → New query</b>, cole o conteúdo do arquivo <code>supabase/retiradas.sql</code> e clique em <b>Run</b>. Depois, recarregue esta página.</div>`;
+  } else if(!finError && wdError){
+    wHtml=`<div class="setup-box"><b>Não foi possível carregar as retiradas.</b> ${esc(wdError.message)}
+      <div style="margin-top:.7rem"><button class="btn btn-ghost btn-sm" onclick="reloadFinance()">Tentar de novo</button></div></div>`;
+  }
+  document.querySelectorAll('[data-setup-w]').forEach(el=>el.innerHTML=wHtml);
 }
-async function reloadFinance(){ await loadFinance(); renderFinance(); renderDebts(); }
+async function reloadFinance(){ await loadFinance(); renderFinance(); renderDebts(); renderPartners(); }
+
+/* ══════════════════════════════════════════════════════════
+   DIVISÃO DE LUCROS — Brenda e Anna (50% cada)
+══════════════════════════════════════════════════════════ */
+let wdCache=[], wdError=null, finView='vendas', editingWdId=null, wdPartner='brenda';
+const PARTNERS=[{id:'brenda',name:'Brenda'},{id:'anna',name:'Anna'}];
+const PARTNER_SHARE=0.5;
+function partnerName(id){ return (PARTNERS.find(p=>p.id===id)||{name:id}).name; }
+
+function setFinView(v){
+  finView=v==='socias'?'socias':'vendas';
+  document.querySelectorAll('#finSeg button').forEach(b=>b.classList.toggle('active',b.dataset.view===finView));
+  $('finViewSales').hidden=finView!=='vendas';
+  $('finViewPartners').hidden=finView!=='socias';
+  $('finTitle').textContent=finView==='socias'?'Divisão de lucros':'Suas vendas';
+  $('finHeadLabel').textContent=finView==='socias'?'Nova retirada':'Nova venda';
+  try{ localStorage.setItem('alluri_fin_view',finView); }catch(e){}
+  if(finView==='socias') renderPartners(); else renderFinance();
+}
+
+function partnerStats(){
+  const totalProfit=salesCache.reduce((a,s)=>a+saleTotals(s).profit,0);
+  return PARTNERS.map(p=>{
+    const mine=wdCache.filter(w=>w.partner===p.id);
+    const share=Math.round(totalProfit*PARTNER_SHARE*100)/100;
+    const withdrawn=Math.round(mine.reduce((a,w)=>a+Number(w.amount||0),0)*100)/100;
+    return {...p,share,withdrawn,available:Math.round((share-withdrawn)*100)/100,count:mine.length,last:mine[0]};
+  });
+}
+
+function renderPartners(){
+  if(!$('partnersCards')) return;
+  const totalProfit=salesCache.reduce((a,s)=>a+saleTotals(s).profit,0);
+  $('pTotalProfit').textContent=brl(totalProfit);
+  $('pTotalSub').textContent=salesCache.length?`de ${plural(salesCache.length,'venda lançada','vendas lançadas')} · cada sócia fica com metade`:'lance vendas no Financeiro para gerar lucro';
+  const street=debtsCache.reduce((a,d)=>a+debtInfo(d).remaining,0);
+  $('pStreetWarn').hidden=!(street>0);
+  $('pStreetWarn').innerHTML=street>0?`<b>Atenção:</b> ${brl(street)} ainda estão nas notinhas, a receber. Parte desse lucro pode não ter entrado no caixa ainda.`:'';
+
+  const stats=partnerStats();
+  $('partnersCards').innerHTML=stats.map(p=>{
+    const neg=p.available<-0.005;
+    return `<div class="partner">
+      <div class="partner-head"><span class="avatar">${p.name[0]}</span><div class="partner-name">${p.name}<small>${Math.round(PARTNER_SHARE*100)}% do lucro</small></div></div>
+      <div class="partner-avail ${neg?'neg':''}">
+        <small>${neg?'Retirou a mais':'Pode retirar'}</small>
+        <b>${brl(Math.abs(p.available))}</b>
+        <span>${p.last?`última retirada em ${fmtDate(p.last.withdrawal_date)}`:'nenhuma retirada ainda'}</span>
+      </div>
+      <div class="partner-rows">
+        <div><span>Parte do lucro</span><b>${brl(p.share)}</b></div>
+        <div><span>Já retirou</span><b>${brl(p.withdrawn)}</b></div>
+      </div>
+      <button class="btn btn-primary" onclick="openWdSheet(null,'${p.id}')"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Lançar retirada</button>
+    </div>`;
+  }).join('');
+
+  const box=$('wdList');
+  if(!finLoaded){ box.innerHTML='<div class="empty">Carregando…</div>'; return; }
+  if(!wdCache.length){
+    box.innerHTML='<div class="empty" style="padding:1.8rem 1rem"><div class="empty-ico">✦</div><p>Nenhuma retirada lançada ainda.</p></div>';
+    return;
+  }
+  box.innerHTML=wdCache.map(w=>`
+    <button class="wd-row p-${esc(w.partner)}" onclick="openWdSheet(${w.id})">
+      <span class="avatar">${esc(partnerName(w.partner)[0])}</span>
+      <div class="wd-main"><b>${esc(partnerName(w.partner))}</b><span>${fmtDate(w.withdrawal_date)}${w.notes?' · '+esc(w.notes):''}</span></div>
+      <span class="wd-amt">− ${brl(w.amount)}</span>
+    </button>`).join('');
+}
+
+function wdAvailableFor(partner){
+  const s=partnerStats().find(p=>p.id===partner);
+  if(!s) return 0;
+  // Ao editar, o valor da própria retirada volta a contar como disponível
+  const editing=editingWdId?wdCache.find(w=>w.id===editingWdId):null;
+  return s.available+(editing&&editing.partner===partner?Number(editing.amount||0):0);
+}
+
+function openWdSheet(id,partner){
+  if(wdError&&wdError.code==='setup'){ showToast('Ative as retiradas primeiro (veja o aviso na tela).','error'); return; }
+  editingWdId=id||null;
+  const w=id?wdCache.find(x=>x.id===id):null;
+  $('wdSheetTitle').textContent=w?'Editar retirada':'Nova retirada';
+  $('wdAmount').value=w?moneyVal(w.amount):'';
+  $('wdDate').value=w?w.withdrawal_date:todayStr();
+  $('wdNotes').value=w?(w.notes||''):'';
+  $('wdDeleteBtn').hidden=!w;
+  $('wdSaveBtn').textContent=w?'Salvar alterações':'Salvar retirada';
+  setWdPartner(w?w.partner:(partner||wdPartner));
+  openSheet('wdSheet');
+  if(window.matchMedia('(hover:hover)').matches) setTimeout(()=>$('wdAmount').focus(),250);
+}
+
+function setWdPartner(p){
+  wdPartner=PARTNERS.some(x=>x.id===p)?p:'brenda';
+  document.querySelectorAll('#wdPartnerPick button').forEach(b=>b.classList.toggle('active',b.dataset.partner===wdPartner));
+  const avail=wdAvailableFor(wdPartner);
+  $('wdAvailLabel').textContent=`${partnerName(wdPartner)} pode retirar`;
+  $('wdAvail').textContent=brl(Math.max(0,avail));
+  updateWdHint();
+}
+
+function setWdAmount(f){
+  const avail=Math.max(0,wdAvailableFor(wdPartner));
+  $('wdAmount').value=moneyVal(Math.round(avail*f*100)/100);
+  updateWdHint();
+}
+
+function updateWdHint(){
+  const avail=wdAvailableFor(wdPartner);
+  const amount=parseMoney($('wdAmount').value);
+  const el=$('wdHint');
+  if(!amount){ el.textContent=''; el.classList.remove('warn'); return; }
+  const rest=Math.round((avail-amount)*100)/100;
+  if(rest<-0.005){ el.textContent=`Passa ${brl(-rest)} do que ${partnerName(wdPartner)} tem direito. Vai ficar como retirada a mais.`; el.classList.add('warn'); }
+  else{ el.textContent=`Depois dessa retirada, ainda sobram ${brl(rest)} para ${partnerName(wdPartner)}.`; el.classList.remove('warn'); }
+}
+
+async function saveWithdrawal(){
+  const amount=parseMoney($('wdAmount').value);
+  if(!amount){ showToast('Informe o valor da retirada.','error'); $('wdAmount').focus(); return; }
+  const payload={partner:wdPartner,amount,withdrawal_date:$('wdDate').value||todayStr(),notes:$('wdNotes').value.trim()};
+  const btn=$('wdSaveBtn'); busy(btn,true);
+  try{
+    if(editingWdId) await api(`/api/admin/withdrawals/${editingWdId}`,{method:'PUT',body:JSON.stringify(payload)});
+    else await api('/api/admin/withdrawals',{method:'POST',body:JSON.stringify(payload)});
+    const rest=wdAvailableFor(wdPartner)-amount;
+    closeSheet('wdSheet');
+    await reloadFinance();
+    showToast(`Retirada de ${partnerName(wdPartner)} salva · ${rest>=0?'ainda pode retirar '+brl(rest):'retirou '+brl(-rest)+' a mais'}`,'success');
+  }catch(e){ if(e.code!=='auth') showToast(e.message,'error'); }
+  finally{ busy(btn,false); }
+}
+
+function deleteWithdrawal(){
+  const id=editingWdId; if(!id) return;
+  const w=wdCache.find(x=>x.id===id);
+  askConfirm('Excluir retirada?',`A retirada de ${brl(w?w.amount:0)} da ${partnerName(w?w.partner:'')} volta para o valor disponível.`,'Excluir',async()=>{
+    try{
+      await api(`/api/admin/withdrawals/${id}`,{method:'DELETE'});
+      closeSheet('wdSheet');
+      showToast('Retirada excluída.','info');
+      await reloadFinance();
+    }catch(e){ if(e.code!=='auth') showToast(e.message,'error'); }
+  });
+}
 
 function periodRange(p){
   const t=todayStr();

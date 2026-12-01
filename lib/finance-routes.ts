@@ -10,12 +10,13 @@ import {
   parseId,
   sanitizeSale,
   sanitizeDebt,
+  sanitizeWithdrawal,
 } from '@/lib/finance'
 
 // Gera os handlers de /api/admin/sales e /api/admin/debts.
 // Todas exigem sessão de admin (middleware + checagem aqui).
 
-const sanitizers = { sales: sanitizeSale, debts: sanitizeDebt }
+const sanitizers = { sales: sanitizeSale, debts: sanitizeDebt, withdrawals: sanitizeWithdrawal }
 
 const unauthorized = () => NextResponse.json({ error: 'Não autorizado.' }, { status: 401 })
 
