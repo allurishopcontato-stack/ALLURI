@@ -220,6 +220,10 @@ footer.site-footer{background:var(--paper);border-top:1px solid var(--line);padd
 .login-sub{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:2rem}
 .login-card .fld{text-align:left}
 .login-error{font-size:.84rem;color:var(--red);margin-top:.8rem;display:none}
+.pass-wrap{position:relative}
+.login-card .pass-wrap input{padding-right:3.2rem}
+.pass-eye{position:absolute;right:4px;top:4px;width:42px;height:40px;border:none;background:none;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.2rem;border-radius:8px}
+.pass-eye:hover{color:var(--ink);background:var(--ivory)}
 .login-back{margin-top:1.4rem;background:none;border:none;color:var(--muted);cursor:pointer;font-size:.8rem}
 .login-back:hover{color:var(--ink)}
 
@@ -561,6 +565,58 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
 .partner-pick button[data-partner=anna] .avatar{background:var(--gold-soft);color:var(--gold)}
 .partner-pick button.active{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .hint.warn{color:var(--red)}
+.seg-full{display:flex;width:100%;margin-bottom:1.1rem}
+.seg-full button{flex:1}
+.wd-amt.in{color:var(--green)}
+.wd-row.k-despesa .avatar{background:var(--sand);color:var(--text);font-family:'Jost',sans-serif;font-size:.95rem}
+.partner-btns{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+
+/* Caixa */
+.cash-hero{padding:1.5rem 1.6rem;margin-bottom:1rem;background:linear-gradient(160deg,#F1F8F3 0%,#FFFFFF 70%);border-color:#CFE6D8}
+.cash-hero.neg{background:linear-gradient(160deg,#FCEFEE 0%,#FFFFFF 70%);border-color:#F0CFCB}
+.cash-hero small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.55rem;font-weight:500}
+.cash-hero b{display:block;font-family:'Jost',sans-serif;font-size:clamp(2.2rem,4vw,3rem);font-weight:600;color:var(--green);letter-spacing:-.02em;line-height:1.05}
+.cash-hero.neg b{color:var(--red)}
+.cash-hero span{display:block;font-size:.84rem;color:var(--muted);margin-top:.55rem;line-height:1.5}
+.cash-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.cash-tot{font-family:'Jost',sans-serif;font-size:1.05rem;font-weight:600;font-variant-numeric:tabular-nums}
+.cash-tot.in{color:var(--green)}
+.cash-tot.out{color:var(--crimson)}
+.cash-line{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:.9rem;color:var(--text)}
+.cash-line:last-child{border-bottom:none}
+.cash-line small{display:block;font-size:.74rem;color:var(--muted);margin-top:.1rem}
+.cash-line b{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Gráfico de faturamento */
+.chart-panel{margin-bottom:1.2rem}
+.chart-sub{font-size:.76rem;color:var(--muted);margin-top:.25rem}
+.legend{display:flex;gap:1rem;font-size:.78rem;color:var(--text)}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.chart-wrap{position:relative;padding:1rem 1.3rem .4rem;min-height:236px}
+.chart-wrap svg{display:block;width:100%;height:236px;overflow:visible}
+.chart-wrap .grid{stroke:#EFE8DF;stroke-width:1}
+.chart-wrap .axis-t{fill:var(--muted);font-size:11px;font-family:'Jost',sans-serif}
+.chart-wrap .cap-t{fill:var(--ink);font-size:11px;font-weight:600;font-family:'Jost',sans-serif}
+.chart-wrap .hit{fill:transparent;cursor:pointer;outline:none}
+.chart-wrap .hit:hover+g rect,.chart-wrap .hit:focus+g rect{filter:brightness(1.12)}
+.chart-wrap .col rect,.chart-wrap .col path{transition:opacity .12s}
+.chart-wrap .col.dim rect,.chart-wrap .col.dim path{opacity:.3}
+.chart-tip{position:absolute;pointer-events:none;background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow-lg);padding:.6rem .75rem;font-size:.8rem;color:var(--text);min-width:160px;opacity:0;transition:opacity .12s;z-index:5}
+.chart-tip.show{opacity:1}
+.chart-tip .t-title{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem}
+.chart-tip .t-row{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.12rem 0}
+.chart-tip .t-row span{display:inline-flex;align-items:center;gap:.4rem}
+.chart-tip .t-row i{width:12px;height:2px;display:inline-block}
+.chart-tip .t-row b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.chart-tip .t-total{border-top:1px solid var(--line);margin-top:.3rem;padding-top:.35rem}
+.chart-table{padding:0 1.3rem 1rem}
+.chart-table summary{font-size:.8rem;color:var(--muted);cursor:pointer;padding:.3rem 0;width:max-content}
+.chart-table summary:hover{color:var(--ink)}
+.chart-table table{width:100%;border-collapse:collapse;margin-top:.5rem;font-size:.84rem}
+.chart-table th{text-align:right;font-weight:500;color:var(--muted);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:.45rem .3rem;border-bottom:1px solid var(--line)}
+.chart-table th:first-child,.chart-table td:first-child{text-align:left}
+.chart-table td{text-align:right;padding:.45rem .3rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;color:var(--ink)}
 
 /* Valores em dinheiro: fonte sem serifa e algarismos de altura igual */
 .kpi-value,.sum-card b,.stat-value,.receivable b,.pay-info b,.order-total,.cart-total-value{font-family:'Jost',sans-serif;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em;font-weight:500;line-height:1.1}
@@ -612,8 +668,26 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
   .debts-grid,.orders-list{grid-template-columns:1fr}
   .seg{display:flex;width:100%}
   .seg button{flex:1;padding:.6rem .5rem}
-  .partners{grid-template-columns:1fr;gap:.8rem}
-  .partner{padding:1.2rem}
+  /* Sócias lado a lado no celular, em versão compacta */
+  .partners{grid-template-columns:1fr 1fr;gap:.6rem}
+  .partner{padding:1rem .85rem;gap:.75rem}
+  .partner-head{gap:.5rem}
+  .partner .avatar{width:34px;height:34px;font-size:1.1rem}
+  .partner-name{font-size:1.3rem}
+  .partner-name small{font-size:.68rem}
+  .partner-avail small{font-size:.6rem;letter-spacing:.14em;margin-bottom:.3rem}
+  .partner-avail b{font-size:clamp(1.15rem,5.6vw,1.5rem)}
+  .partner-avail span{font-size:.68rem;line-height:1.35}
+  .partner-rows{padding:.2rem .6rem}
+  .partner-rows div{flex-direction:column;align-items:flex-start;gap:.05rem;padding:.4rem 0;font-size:.72rem}
+  .partner-rows b{font-size:.86rem}
+  .partner-btns{grid-template-columns:1fr;gap:.4rem}
+  .partner-btns .btn{min-height:40px;padding:.5rem;font-size:.82rem}
+  .cash-grid{grid-template-columns:1fr;gap:.8rem}
+  .cash-hero{padding:1.2rem}
+  .chart-wrap{padding:.8rem .6rem .2rem}
+  .chart-table{padding:0 1rem 1rem}
+  .chart-panel .panel-head{padding:1rem}
   .profit-base{padding:1.1rem 1.2rem}
   .list-tools .search{max-width:none;flex-basis:100%}
   .panel-head .search{max-width:none;flex-basis:100%}
@@ -839,7 +913,13 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
       <img src="/logo-wordmark.png" alt="ALLURI">
       <div class="login-sub">Painel Administrativo</div>
       <input type="text" id="loginUser" placeholder="Usuário" autocomplete="username" autocapitalize="off">
-      <input type="password" id="loginPass" placeholder="Senha" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLogin()">
+      <div class="pass-wrap">
+        <input type="password" id="loginPass" placeholder="Senha" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" onkeydown="if(event.key==='Enter')doLogin()">
+        <button type="button" class="pass-eye" id="passEye" onclick="togglePass()" aria-label="Mostrar senha" title="Mostrar senha">
+          <svg class="i eye-open" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="i eye-closed" viewBox="0 0 24 24" hidden><path d="M3 3l18 18"/><path d="M10.6 5.6A10 10 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a16 16 0 0 1-3 3.7M6.3 7.3A15.6 15.6 0 0 0 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+        </button>
+      </div>
       <button class="btn btn-primary btn-block" onclick="doLogin()">Entrar</button>
       <p class="login-error" id="loginError">Usuário ou senha incorretos</p>
       <button class="login-back" onclick="showStore()">← Voltar à loja</button>
@@ -889,7 +969,8 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
 
           <div class="seg" id="finSeg">
             <button type="button" data-view="vendas" class="active" onclick="setFinView('vendas')">Vendas</button>
-            <button type="button" data-view="socias" onclick="setFinView('socias')">Divisão de lucros</button>
+            <button type="button" data-view="socias" onclick="setFinView('socias')">Sócias</button>
+            <button type="button" data-view="caixa" onclick="setFinView('caixa')">Caixa</button>
           </div>
 
           <!-- ── Divisão de lucros ── -->
@@ -897,7 +978,7 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
             <div data-setup-w></div>
             <div class="profit-base panel">
               <div>
-                <small>Lucro total acumulado</small>
+                <small>Lucro para dividir</small>
                 <b id="pTotalProfit">R$ 0,00</b>
                 <span id="pTotalSub">de todas as vendas lançadas</span>
               </div>
@@ -906,13 +987,52 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
             <div class="street-warn" id="pStreetWarn" hidden></div>
             <div class="partners" id="partnersCards"></div>
             <div class="panel">
-              <div class="panel-head"><span class="panel-title">Histórico de retiradas</span></div>
+              <div class="panel-head"><span class="panel-title">Retiradas e investimentos</span></div>
               <div class="panel-body" id="wdList"></div>
+            </div>
+          </div>
+
+          <!-- ── Caixa da empresa ── -->
+          <div id="finViewCaixa" hidden>
+            <div data-setup-w></div>
+            <div class="cash-hero panel" id="cxHero">
+              <small>Saldo em caixa agora</small>
+              <b id="cxBalance">R$ 0,00</b>
+              <span id="cxBalanceSub">—</span>
+            </div>
+            <div class="street-warn" id="cxStreet" hidden></div>
+            <div class="cash-grid">
+              <div class="panel">
+                <div class="panel-head"><span class="panel-title">Entrou</span><b class="cash-tot in" id="cxInTotal">R$ 0,00</b></div>
+                <div class="panel-body" id="cxIn"></div>
+              </div>
+              <div class="panel">
+                <div class="panel-head"><span class="panel-title">Saiu</span><b class="cash-tot out" id="cxOutTotal">R$ 0,00</b></div>
+                <div class="panel-body" id="cxOut"></div>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-head">
+                <span class="panel-title">Movimentações do caixa</span>
+                <div style="display:flex;gap:.4rem">
+                  <button class="btn btn-soft btn-sm" onclick="openWdSheet(null,null,'despesa')">+ Despesa</button>
+                  <button class="btn btn-soft btn-sm" onclick="openWdSheet(null,null,'aporte')">+ Investimento</button>
+                </div>
+              </div>
+              <div class="panel-body" id="cxMoves"></div>
             </div>
           </div>
 
           <!-- ── Vendas ── -->
           <div id="finViewSales">
+          <div class="panel chart-panel">
+            <div class="panel-head">
+              <div><span class="panel-title">Faturamento por mês</span><div class="chart-sub" id="revChartSub">últimos 12 meses</div></div>
+              <div class="legend"><span><i style="background:#C8902E"></i>Custo</span><span><i style="background:#188A57"></i>Lucro</span></div>
+            </div>
+            <div class="chart-wrap" id="revChart"></div>
+            <details class="chart-table"><summary>Ver em tabela</summary><div id="revTable"></div></details>
+          </div>
           <div class="chips scroll" id="finPeriodChips">
             <button class="chip" data-period="today" onclick="setFinPeriod('today')">Hoje</button>
             <button class="chip" data-period="7d" onclick="setFinPeriod('7d')">7 dias</button>
@@ -1121,9 +1241,12 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
       <label class="fld"><span>WhatsApp <em>(opcional, para cobrar)</em></span><input class="inp" id="dPhone" type="tel" inputmode="tel" placeholder="(37) 99999-9999" autocomplete="off"></label>
       <label class="fld"><span>O que comprou</span><textarea class="inp" id="dDesc" rows="2" placeholder="Ex: 1 colar Lua Cheia + 1 brinco Aurora"></textarea></label>
       <div class="row2">
-        <label class="fld"><span>Valor total</span><div class="money"><i>R$</i><input class="inp" id="dTotal" inputmode="decimal" placeholder="0,00" autocomplete="off"></div></label>
-        <label class="fld" id="dEntryWrap"><span>Já pagou <em>(entrada)</em></span><div class="money"><i>R$</i><input class="inp" id="dEntry" inputmode="decimal" placeholder="0,00" autocomplete="off"></div></label>
+        <label class="fld"><span>Custo <em>(total)</em></span><div class="money"><i>R$</i><input class="inp" id="dCost" inputmode="decimal" placeholder="0,00" autocomplete="off" oninput="updateDebtPreview()"></div></label>
+        <label class="fld"><span>Vendi por <em>(total)</em></span><div class="money"><i>R$</i><input class="inp" id="dTotal" inputmode="decimal" placeholder="0,00" autocomplete="off" oninput="updateDebtPreview()"></div></label>
       </div>
+      <div class="preview" id="debtPreview"></div>
+      <p class="hint" id="debtLinkHint" style="margin:-.6rem 0 1rem"></p>
+      <label class="fld" id="dEntryWrap"><span>Já pagou <em>(entrada)</em></span><div class="money"><i>R$</i><input class="inp" id="dEntry" inputmode="decimal" placeholder="0,00" autocomplete="off"></div></label>
       <div class="row2">
         <label class="fld"><span>Comprou em</span><input class="inp" id="dPurchase" type="date"></label>
         <label class="fld"><span>Pagar até</span><input class="inp" id="dDue" type="date"></label>
@@ -1150,20 +1273,25 @@ input[type=date].inp::-webkit-date-and-time-value{text-align:left}
     <div class="sheet-grab"></div>
     <div class="sheet-head"><h2 id="wdSheetTitle">Nova retirada</h2><button class="sheet-x" onclick="closeSheet('wdSheet')" aria-label="Fechar">✕</button></div>
     <div class="sheet-body">
-      <div class="fld"><span class="fld-label">Quem está retirando</span>
+      <div class="seg seg-full" id="wdKindSeg">
+        <button type="button" data-kind="retirada" onclick="setWdKind('retirada')">Retirada</button>
+        <button type="button" data-kind="aporte" onclick="setWdKind('aporte')">Investiu</button>
+        <button type="button" data-kind="despesa" onclick="setWdKind('despesa')">Despesa</button>
+      </div>
+      <div class="fld" id="wdPartnerFld"><span class="fld-label" id="wdPartnerLabel">Quem está retirando</span>
         <div class="partner-pick" id="wdPartnerPick">
           <button type="button" data-partner="brenda" onclick="setWdPartner('brenda')"><span class="avatar">B</span>Brenda</button>
           <button type="button" data-partner="anna" onclick="setWdPartner('anna')"><span class="avatar">A</span>Anna</button>
         </div>
       </div>
       <div class="pay-info"><small id="wdAvailLabel">Pode retirar</small><b id="wdAvail">R$ 0,00</b></div>
-      <label class="fld"><span>Valor da retirada</span><div class="money"><i>R$</i><input class="inp" id="wdAmount" inputmode="decimal" placeholder="0,00" autocomplete="off" oninput="updateWdHint()"></div></label>
-      <div class="quick" style="margin:-.5rem 0 .4rem">
+      <label class="fld"><span id="wdAmountLabel">Valor da retirada</span><div class="money"><i>R$</i><input class="inp" id="wdAmount" inputmode="decimal" placeholder="0,00" autocomplete="off" oninput="updateWdHint()"></div></label>
+      <div class="quick" id="wdQuick" style="margin:-.5rem 0 .4rem">
         <button type="button" onclick="setWdAmount(1)">Tudo disponível</button><button type="button" onclick="setWdAmount(.5)">Metade</button>
       </div>
       <p class="hint" id="wdHint" style="margin-bottom:1rem"></p>
       <label class="fld"><span>Data</span><input class="inp" id="wdDate" type="date"></label>
-      <label class="fld"><span>Observação <em>(opcional)</em></span><input class="inp" id="wdNotes" placeholder="Ex: Pix para conta pessoal" autocomplete="off"></label>
+      <label class="fld"><span id="wdNotesLabel">Observação <em>(opcional)</em></span><input class="inp" id="wdNotes" placeholder="Ex: Pix para conta pessoal" autocomplete="off"></label>
     </div>
     <div class="sheet-foot">
       <button class="btn btn-danger" id="wdDeleteBtn" onclick="deleteWithdrawal()" hidden aria-label="Excluir retirada"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
@@ -1661,7 +1789,21 @@ document.getElementById('productModal').addEventListener('click',function(e){if(
 /* ══════════════════════════════════════════════════════════
    LOGIN
 ══════════════════════════════════════════════════════════ */
+// O painel fica no endereço #admin-alluri: atualizar a página mantém o painel aberto,
+// e o "voltar" do celular (ou o botão Ver loja) leva de volta para a loja.
+const ADMIN_HASH='#admin-alluri';
+function markAdminUrl(){
+  if(location.hash!==ADMIN_HASH) history.pushState({alluriAdmin:true},'',location.pathname+location.search+ADMIN_HASH);
+}
 function showStore(){
+  // Saída pelo botão: volta no histórico se o painel foi aberto nesta visita; senão só limpa o endereço
+  if(location.hash===ADMIN_HASH){
+    if(history.state&&history.state.alluriAdmin){ history.back(); return; }
+    history.replaceState(null,'',location.pathname+location.search);
+  }
+  renderStoreView();
+}
+function renderStoreView(){
   closeAllSheets();
   document.getElementById('storeView').style.display='block';
   document.getElementById('adminLogin').style.display='none';
@@ -1670,15 +1812,18 @@ function showStore(){
   renderProducts(currentFilter);
 }
 function showAdminLogin(){
+  markAdminUrl();
   document.getElementById('storeView').style.display='none';
   document.getElementById('adminLogin').style.display='block';
   document.getElementById('adminPanel').style.display='none';
   document.getElementById('loginUser').value='';
   document.getElementById('loginPass').value='';
+  togglePass(false);
   document.getElementById('loginError').style.display='none';
   setTimeout(()=>document.getElementById('loginUser').focus(),100);
 }
 async function openAdminPanel(){
+  markAdminUrl();
   document.getElementById('storeView').style.display='none';
   document.getElementById('adminLogin').style.display='none';
   document.getElementById('adminPanel').style.display='block';
@@ -1718,6 +1863,16 @@ async function doLogin(){
     errEl.style.display='block';
   }
 }
+function togglePass(force){
+  const inp=document.getElementById('loginPass');
+  const show=force===undefined?inp.type==='password':force;
+  inp.type=show?'text':'password';
+  const btn=document.getElementById('passEye');
+  btn.querySelector('.eye-open').hidden=show;
+  btn.querySelector('.eye-closed').hidden=!show;
+  btn.setAttribute('aria-label',show?'Esconder senha':'Mostrar senha');
+  btn.title=show?'Esconder senha':'Mostrar senha';
+}
 async function doLogout(){
   try{ await fetch('/api/admin/logout',{method:'POST',credentials:'same-origin'}); }catch(e){}
   salesCache=[]; debtsCache=[]; wdCache=[]; finLoaded=false;
@@ -1748,13 +1903,13 @@ function showAdminTab(tab){
   $('admFab').hidden=!['financeiro','notinhas','products'].includes(tab);
   try{ localStorage.setItem('alluri_admin_tab',tab); }catch(e){}
   if(tab==='pedidos') renderOrders();
-  if(tab==='financeiro'){ renderFinance(); renderPartners(); }
+  if(tab==='financeiro'){ renderFinance(); renderPartners(); renderCash(); }
   if(tab==='notinhas') renderDebts();
   window.scrollTo({top:0});
 }
 
 function fabAction(){
-  if(currentTab==='financeiro'){ if(finView==='socias') openWdSheet(); else openSaleSheet(); }
+  if(currentTab==='financeiro'){ if(finView==='socias') openWdSheet(null,null,'retirada'); else if(finView==='caixa') openWdSheet(null,null,'despesa'); else openSaleSheet(); }
   else if(currentTab==='notinhas') openDebtSheet();
   else if(currentTab==='products') openProductForm(null);
 }
@@ -1877,47 +2032,91 @@ function renderSetupBoxes(){
   }
   document.querySelectorAll('[data-setup-w]').forEach(el=>el.innerHTML=wHtml);
 }
-async function reloadFinance(){ await loadFinance(); renderFinance(); renderDebts(); renderPartners(); }
+async function reloadFinance(){ await loadFinance(); renderFinance(); renderDebts(); renderPartners(); renderCash(); }
 
 /* ══════════════════════════════════════════════════════════
-   DIVISÃO DE LUCROS — Brenda e Anna (50% cada)
+   SÓCIAS E CAIXA — Brenda e Anna (50% cada)
+   Movimentações (tabela withdrawals):
+     retirada → sócia tirou dinheiro  (sai do caixa, desconta da parte dela)
+     aporte   → sócia investiu do próprio bolso (entra no caixa, ela pode retirar de volta)
+     despesa  → gasto da empresa (sai do caixa e diminui o lucro a dividir)
 ══════════════════════════════════════════════════════════ */
-let wdCache=[], wdError=null, finView='vendas', editingWdId=null, wdPartner='brenda';
+let wdCache=[], wdError=null, finView='vendas', editingWdId=null, wdPartner='brenda', wdKind='retirada';
 const PARTNERS=[{id:'brenda',name:'Brenda'},{id:'anna',name:'Anna'}];
 const PARTNER_SHARE=0.5;
-function partnerName(id){ return (PARTNERS.find(p=>p.id===id)||{name:id}).name; }
+const KIND_LABEL={retirada:'Retirada',aporte:'Investiu',despesa:'Despesa'};
+function partnerName(id){ return (PARTNERS.find(p=>p.id===id)||{name:id||'—'}).name; }
+function moveKind(w){ return w.kind||'retirada'; }
+const r2=n=>Math.round(n*100)/100;
 
+const FIN_VIEWS={
+  vendas:{el:'finViewSales',title:'Suas vendas',btn:'Nova venda'},
+  socias:{el:'finViewPartners',title:'Divisão de lucros',btn:'Nova retirada'},
+  caixa:{el:'finViewCaixa',title:'Caixa da empresa',btn:'Nova despesa'},
+};
 function setFinView(v){
-  finView=v==='socias'?'socias':'vendas';
+  finView=FIN_VIEWS[v]?v:'vendas';
   document.querySelectorAll('#finSeg button').forEach(b=>b.classList.toggle('active',b.dataset.view===finView));
-  $('finViewSales').hidden=finView!=='vendas';
-  $('finViewPartners').hidden=finView!=='socias';
-  $('finTitle').textContent=finView==='socias'?'Divisão de lucros':'Suas vendas';
-  $('finHeadLabel').textContent=finView==='socias'?'Nova retirada':'Nova venda';
+  Object.entries(FIN_VIEWS).forEach(([k,cfg])=>{ $(cfg.el).hidden=k!==finView; });
+  $('finTitle').textContent=FIN_VIEWS[finView].title;
+  $('finHeadLabel').textContent=FIN_VIEWS[finView].btn;
   try{ localStorage.setItem('alluri_fin_view',finView); }catch(e){}
-  if(finView==='socias') renderPartners(); else renderFinance();
+  if(finView==='socias') renderPartners();
+  else if(finView==='caixa') renderCash();
+  else renderFinance();
+}
+
+function finTotals(){
+  let salesProfit=0, salesCost=0, cashSales=0;
+  salesCache.forEach(s=>{ const t=saleTotals(s); salesProfit+=t.profit; salesCost+=t.cost; if(s.payment_method!=='fiado') cashSales+=t.rev; });
+  const sum=k=>wdCache.filter(w=>moveKind(w)===k).reduce((a,w)=>a+Number(w.amount||0),0);
+  const expenses=sum('despesa'), invested=sum('aporte'), withdrawn=sum('retirada');
+  let debtPaid=0; debtsCache.forEach(d=>(d.payments||[]).forEach(p=>{ debtPaid+=Number(p.amount||0); }));
+  const street=debtsCache.reduce((a,d)=>a+debtInfo(d).remaining,0);
+  const netProfit=salesProfit-expenses;
+  const cashIn=cashSales+debtPaid+invested, cashOut=salesCost+expenses+withdrawn;
+  return {salesProfit,salesCost,cashSales,expenses,invested,withdrawn,debtPaid,street,netProfit,cashIn,cashOut,balance:cashIn-cashOut};
 }
 
 function partnerStats(){
-  const totalProfit=salesCache.reduce((a,s)=>a+saleTotals(s).profit,0);
+  const {netProfit}=finTotals();
   return PARTNERS.map(p=>{
     const mine=wdCache.filter(w=>w.partner===p.id);
-    const share=Math.round(totalProfit*PARTNER_SHARE*100)/100;
-    const withdrawn=Math.round(mine.reduce((a,w)=>a+Number(w.amount||0),0)*100)/100;
-    return {...p,share,withdrawn,available:Math.round((share-withdrawn)*100)/100,count:mine.length,last:mine[0]};
+    const share=r2(netProfit*PARTNER_SHARE);
+    const invested=r2(mine.filter(w=>moveKind(w)==='aporte').reduce((a,w)=>a+Number(w.amount||0),0));
+    const withdrawn=r2(mine.filter(w=>moveKind(w)==='retirada').reduce((a,w)=>a+Number(w.amount||0),0));
+    const lastW=mine.find(w=>moveKind(w)==='retirada');
+    return {...p,share,invested,withdrawn,available:r2(share+invested-withdrawn),lastW};
   });
+}
+
+function moveRow(w){
+  const k=moveKind(w), out=k!=='aporte';
+  const who=k==='despesa'?'Despesa':partnerName(w.partner);
+  const what=k==='despesa'?esc(w.notes||'Despesa'):(k==='aporte'?'Investiu do próprio bolso':'Retirada');
+  const extra=k!=='despesa'&&w.notes?' · '+esc(w.notes):'';
+  return `<button class="wd-row p-${esc(w.partner||'')} k-${k}" onclick="openWdSheet(${w.id})">
+      <span class="avatar">${k==='despesa'?'−':esc(who[0])}</span>
+      <div class="wd-main"><b>${k==='despesa'?what:esc(who)}</b><span>${fmtDate(w.withdrawal_date)} · ${k==='despesa'?'gasto da empresa':what}${extra}</span></div>
+      <span class="wd-amt ${out?'':'in'}">${out?'−':'+'} ${brl(w.amount)}</span>
+    </button>`;
 }
 
 function renderPartners(){
   if(!$('partnersCards')) return;
-  const totalProfit=salesCache.reduce((a,s)=>a+saleTotals(s).profit,0);
-  $('pTotalProfit').textContent=brl(totalProfit);
-  $('pTotalSub').textContent=salesCache.length?`de ${plural(salesCache.length,'venda lançada','vendas lançadas')} · cada sócia fica com metade`:'lance vendas no Financeiro para gerar lucro';
-  const street=debtsCache.reduce((a,d)=>a+debtInfo(d).remaining,0);
-  $('pStreetWarn').hidden=!(street>0);
-  $('pStreetWarn').innerHTML=street>0?`<b>Atenção:</b> ${brl(street)} ainda estão nas notinhas, a receber. Parte desse lucro pode não ter entrado no caixa ainda.`:'';
-
+  const t=finTotals();
+  $('pTotalProfit').textContent=brl(t.netProfit);
+  let sub=salesCache.length?`lucro de ${plural(salesCache.length,'venda','vendas')}`:'lance vendas para gerar lucro';
+  if(t.expenses>0) sub+=` menos ${brl(t.expenses)} de despesas`;
+  $('pTotalSub').textContent=sub+' · cada sócia fica com metade';
   const stats=partnerStats();
+  const totalAvail=stats.reduce((a,p)=>a+Math.max(0,p.available),0);
+  const warns=[];
+  if(totalAvail>t.balance+0.005) warns.push(`As duas juntas podem retirar ${brl(totalAvail)}, mas o caixa tem <b>${brl(Math.max(0,t.balance))}</b> agora. O resto do lucro ainda não virou dinheiro (vendas fiado a receber).`);
+  if(t.street>0) warns.push(`${brl(t.street)} ainda estão nas notinhas, a receber.`);
+  $('pStreetWarn').hidden=!warns.length;
+  $('pStreetWarn').innerHTML=warns.length?`<b>Atenção:</b> ${warns.join(' ')} <a href="#" onclick="setFinView('caixa');return false" style="color:inherit;font-weight:600">Ver o caixa</a>`:'';
+
   $('partnersCards').innerHTML=stats.map(p=>{
     const neg=p.available<-0.005;
     return `<div class="partner">
@@ -1925,106 +2124,278 @@ function renderPartners(){
       <div class="partner-avail ${neg?'neg':''}">
         <small>${neg?'Retirou a mais':'Pode retirar'}</small>
         <b>${brl(Math.abs(p.available))}</b>
-        <span>${p.last?`última retirada em ${fmtDate(p.last.withdrawal_date)}`:'nenhuma retirada ainda'}</span>
+        <span>${p.lastW?`última retirada em ${fmtDate(p.lastW.withdrawal_date)}`:'nenhuma retirada ainda'}</span>
       </div>
       <div class="partner-rows">
         <div><span>Parte do lucro</span><b>${brl(p.share)}</b></div>
-        <div><span>Já retirou</span><b>${brl(p.withdrawn)}</b></div>
+        <div><span>Investiu do bolso</span><b>+ ${brl(p.invested)}</b></div>
+        <div><span>Já retirou</span><b>− ${brl(p.withdrawn)}</b></div>
       </div>
-      <button class="btn btn-primary" onclick="openWdSheet(null,'${p.id}')"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Lançar retirada</button>
+      <div class="partner-btns">
+        <button class="btn btn-primary" onclick="openWdSheet(null,'${p.id}','retirada')">Retirar</button>
+        <button class="btn btn-ghost" onclick="openWdSheet(null,'${p.id}','aporte')">Investiu</button>
+      </div>
     </div>`;
   }).join('');
 
   const box=$('wdList');
   if(!finLoaded){ box.innerHTML='<div class="empty">Carregando…</div>'; return; }
-  if(!wdCache.length){
-    box.innerHTML='<div class="empty" style="padding:1.8rem 1rem"><div class="empty-ico">✦</div><p>Nenhuma retirada lançada ainda.</p></div>';
-    return;
-  }
-  box.innerHTML=wdCache.map(w=>`
-    <button class="wd-row p-${esc(w.partner)}" onclick="openWdSheet(${w.id})">
-      <span class="avatar">${esc(partnerName(w.partner)[0])}</span>
-      <div class="wd-main"><b>${esc(partnerName(w.partner))}</b><span>${fmtDate(w.withdrawal_date)}${w.notes?' · '+esc(w.notes):''}</span></div>
-      <span class="wd-amt">− ${brl(w.amount)}</span>
-    </button>`).join('');
+  const moves=wdCache.filter(w=>moveKind(w)!=='despesa');
+  box.innerHTML=moves.length?moves.map(moveRow).join(''):'<div class="empty" style="padding:1.8rem 1rem"><div class="empty-ico">✦</div><p>Nenhuma retirada ou investimento lançado ainda.</p></div>';
 }
 
+function renderCash(){
+  if(!$('cxBalance')) return;
+  const t=finTotals();
+  const neg=t.balance<-0.005;
+  $('cxHero').classList.toggle('neg',neg);
+  $('cxBalance').textContent=brl(t.balance);
+  $('cxBalanceSub').textContent=neg
+    ?'Saiu mais do que entrou. Confira se todas as vendas e investimentos foram lançados.'
+    :'Dinheiro que já entrou, menos o que já saiu. Vendas fiado só contam quando a notinha é paga.';
+  $('cxStreet').hidden=!(t.street>0);
+  $('cxStreet').innerHTML=t.street>0?`<b>A receber:</b> mais ${brl(t.street)} vão entrar quando as notinhas forem pagas.`:'';
+  $('cxInTotal').textContent=brl(t.cashIn);
+  $('cxOutTotal').textContent=brl(t.cashOut);
+  $('cxIn').innerHTML=`
+    <div class="cash-line"><div>Vendas recebidas<small>Pix, dinheiro e cartão</small></div><b>${brl(t.cashSales)}</b></div>
+    <div class="cash-line"><div>Notinhas pagas<small>pagamentos de quem comprou fiado</small></div><b>${brl(t.debtPaid)}</b></div>
+    <div class="cash-line"><div>Investimento das sócias<small>dinheiro do próprio bolso</small></div><b>${brl(t.invested)}</b></div>`;
+  $('cxOut').innerHTML=`
+    <div class="cash-line"><div>Custo dos produtos vendidos<small>o que foi pago pelas peças</small></div><b>${brl(t.salesCost)}</b></div>
+    <div class="cash-line"><div>Despesas da empresa<small>embalagem, frete, anúncios…</small></div><b>${brl(t.expenses)}</b></div>
+    <div class="cash-line"><div>Retiradas das sócias<small>Brenda e Anna</small></div><b>${brl(t.withdrawn)}</b></div>`;
+  const box=$('cxMoves');
+  if(!finLoaded){ box.innerHTML='<div class="empty">Carregando…</div>'; return; }
+  box.innerHTML=wdCache.length?wdCache.map(moveRow).join(''):'<div class="empty" style="padding:1.8rem 1rem"><div class="empty-ico">✦</div><p>Nenhuma despesa, retirada ou investimento ainda.</p></div>';
+}
+
+/* ── Sheet de movimentação ── */
 function wdAvailableFor(partner){
   const s=partnerStats().find(p=>p.id===partner);
   if(!s) return 0;
-  // Ao editar, o valor da própria retirada volta a contar como disponível
-  const editing=editingWdId?wdCache.find(w=>w.id===editingWdId):null;
-  return s.available+(editing&&editing.partner===partner?Number(editing.amount||0):0);
+  // Ao editar, desfaz o efeito da própria movimentação antes de calcular
+  const ed=editingWdId?wdCache.find(w=>w.id===editingWdId):null;
+  let adj=0;
+  if(ed&&ed.partner===partner){ adj=moveKind(ed)==='retirada'?Number(ed.amount||0):moveKind(ed)==='aporte'?-Number(ed.amount||0):0; }
+  return r2(s.available+adj);
+}
+function cashBalanceForEdit(){
+  const t=finTotals();
+  const ed=editingWdId?wdCache.find(w=>w.id===editingWdId):null;
+  if(!ed) return t.balance;
+  return t.balance+(moveKind(ed)==='aporte'?-Number(ed.amount||0):Number(ed.amount||0));
 }
 
-function openWdSheet(id,partner){
+function openWdSheet(id,partner,kind){
   if(wdError&&wdError.code==='setup'){ showToast('Ative as retiradas primeiro (veja o aviso na tela).','error'); return; }
   editingWdId=id||null;
   const w=id?wdCache.find(x=>x.id===id):null;
-  $('wdSheetTitle').textContent=w?'Editar retirada':'Nova retirada';
   $('wdAmount').value=w?moneyVal(w.amount):'';
   $('wdDate').value=w?w.withdrawal_date:todayStr();
   $('wdNotes').value=w?(w.notes||''):'';
   $('wdDeleteBtn').hidden=!w;
-  $('wdSaveBtn').textContent=w?'Salvar alterações':'Salvar retirada';
-  setWdPartner(w?w.partner:(partner||wdPartner));
+  if(w&&w.partner) wdPartner=w.partner; else if(partner) wdPartner=partner;
+  setWdKind(w?moveKind(w):(kind||(finView==='caixa'?'despesa':'retirada')));
   openSheet('wdSheet');
-  if(window.matchMedia('(hover:hover)').matches) setTimeout(()=>$('wdAmount').focus(),250);
+  if(window.matchMedia('(hover:hover)').matches) setTimeout(()=>$(wdKind==='despesa'&&!w?'wdNotes':'wdAmount').focus(),250);
+}
+
+function setWdKind(k){
+  wdKind=KIND_LABEL[k]?k:'retirada';
+  document.querySelectorAll('#wdKindSeg button').forEach(b=>b.classList.toggle('active',b.dataset.kind===wdKind));
+  const editing=!!editingWdId;
+  const titles={retirada:'retirada',aporte:'investimento',despesa:'despesa'};
+  $('wdSheetTitle').textContent=(editing?'Editar ':'Nova ')+titles[wdKind];
+  if(wdKind==='aporte'&&!editing) $('wdSheetTitle').textContent='Novo investimento';
+  $('wdPartnerFld').hidden=wdKind==='despesa';
+  $('wdPartnerLabel').textContent=wdKind==='aporte'?'Quem colocou o dinheiro':'Quem está retirando';
+  $('wdQuick').hidden=wdKind!=='retirada';
+  $('wdAmountLabel').textContent={retirada:'Valor da retirada',aporte:'Quanto investiu',despesa:'Valor da despesa'}[wdKind];
+  $('wdNotesLabel').innerHTML=wdKind==='despesa'?'Descrição':'Observação <em>(opcional)</em>';
+  $('wdNotes').placeholder={retirada:'Ex: Pix para conta pessoal',aporte:'Ex: comprou estoque de perfumes',despesa:'Ex: embalagens, frete, anúncio'}[wdKind];
+  $('wdSaveBtn').textContent=editing?'Salvar alterações':{retirada:'Salvar retirada',aporte:'Salvar investimento',despesa:'Salvar despesa'}[wdKind];
+  setWdPartner(wdPartner);
 }
 
 function setWdPartner(p){
   wdPartner=PARTNERS.some(x=>x.id===p)?p:'brenda';
   document.querySelectorAll('#wdPartnerPick button').forEach(b=>b.classList.toggle('active',b.dataset.partner===wdPartner));
-  const avail=wdAvailableFor(wdPartner);
-  $('wdAvailLabel').textContent=`${partnerName(wdPartner)} pode retirar`;
-  $('wdAvail').textContent=brl(Math.max(0,avail));
+  if(wdKind==='despesa'){
+    $('wdAvailLabel').textContent='Saldo em caixa';
+    $('wdAvail').textContent=brl(cashBalanceForEdit());
+  } else {
+    $('wdAvailLabel').textContent=`${partnerName(wdPartner)} pode retirar`;
+    $('wdAvail').textContent=brl(Math.max(0,wdAvailableFor(wdPartner)));
+  }
   updateWdHint();
 }
 
 function setWdAmount(f){
   const avail=Math.max(0,wdAvailableFor(wdPartner));
-  $('wdAmount').value=moneyVal(Math.round(avail*f*100)/100);
+  $('wdAmount').value=moneyVal(r2(avail*f));
   updateWdHint();
 }
 
 function updateWdHint(){
-  const avail=wdAvailableFor(wdPartner);
   const amount=parseMoney($('wdAmount').value);
   const el=$('wdHint');
-  if(!amount){ el.textContent=''; el.classList.remove('warn'); return; }
-  const rest=Math.round((avail-amount)*100)/100;
-  if(rest<-0.005){ el.textContent=`Passa ${brl(-rest)} do que ${partnerName(wdPartner)} tem direito. Vai ficar como retirada a mais.`; el.classList.add('warn'); }
-  else{ el.textContent=`Depois dessa retirada, ainda sobram ${brl(rest)} para ${partnerName(wdPartner)}.`; el.classList.remove('warn'); }
+  el.classList.remove('warn');
+  if(!amount){ el.textContent=''; return; }
+  const name=partnerName(wdPartner);
+  if(wdKind==='aporte'){
+    el.textContent=`${name} vai poder retirar ${brl(wdAvailableFor(wdPartner)+amount)} (inclui esse valor de volta).`;
+  } else if(wdKind==='despesa'){
+    const after=cashBalanceForEdit()-amount;
+    el.textContent=`O caixa fica com ${brl(after)}. A despesa também diminui o lucro dividido entre as sócias.`;
+    if(after<-0.005) el.classList.add('warn');
+  } else {
+    const rest=r2(wdAvailableFor(wdPartner)-amount);
+    if(rest<-0.005){ el.textContent=`Passa ${brl(-rest)} do que ${name} tem direito. Vai ficar como retirada a mais.`; el.classList.add('warn'); }
+    else el.textContent=`Depois dessa retirada, ainda sobram ${brl(rest)} para ${name}.`;
+  }
 }
 
 async function saveWithdrawal(){
   const amount=parseMoney($('wdAmount').value);
-  if(!amount){ showToast('Informe o valor da retirada.','error'); $('wdAmount').focus(); return; }
-  const payload={partner:wdPartner,amount,withdrawal_date:$('wdDate').value||todayStr(),notes:$('wdNotes').value.trim()};
+  const notes=$('wdNotes').value.trim();
+  if(!amount){ showToast('Informe o valor.','error'); $('wdAmount').focus(); return; }
+  if(wdKind==='despesa'&&!notes){ showToast('Descreva a despesa.','error'); $('wdNotes').focus(); return; }
+  const orig=editingWdId?wdCache.find(x=>x.id===editingWdId):null;
+  const payload={kind:wdKind,partner:wdKind==='despesa'?null:wdPartner,amount,withdrawal_date:$('wdDate').value||todayStr(),notes,
+    kind_explicit:!!(orig&&moveKind(orig)!==wdKind)};
+  const before=wdKind==='despesa'?cashBalanceForEdit():wdAvailableFor(wdPartner);
   const btn=$('wdSaveBtn'); busy(btn,true);
   try{
     if(editingWdId) await api(`/api/admin/withdrawals/${editingWdId}`,{method:'PUT',body:JSON.stringify(payload)});
     else await api('/api/admin/withdrawals',{method:'POST',body:JSON.stringify(payload)});
-    const rest=wdAvailableFor(wdPartner)-amount;
     closeSheet('wdSheet');
     await reloadFinance();
-    showToast(`Retirada de ${partnerName(wdPartner)} salva · ${rest>=0?'ainda pode retirar '+brl(rest):'retirou '+brl(-rest)+' a mais'}`,'success');
-  }catch(e){ if(e.code!=='auth') showToast(e.message,'error'); }
+    const name=partnerName(wdPartner);
+    let msg;
+    if(wdKind==='aporte') msg=`Investimento de ${name} salvo · pode retirar ${brl(before+amount)}`;
+    else if(wdKind==='despesa') msg=`Despesa salva · caixa com ${brl(before-amount)}`;
+    else { const rest=before-amount; msg=`Retirada de ${name} salva · ${rest>=0?'ainda pode retirar '+brl(rest):'retirou '+brl(-rest)+' a mais'}`; }
+    showToast(msg,'success');
+  }catch(e){
+    if(e.code==='auth') return;
+    if(e.code==='setup_update') showToast('Para investimentos e despesas, falta rodar o SQL de atualização no Supabase.','error');
+    else showToast(e.message,'error');
+  }
   finally{ busy(btn,false); }
 }
 
 function deleteWithdrawal(){
   const id=editingWdId; if(!id) return;
-  const w=wdCache.find(x=>x.id===id);
-  askConfirm('Excluir retirada?',`A retirada de ${brl(w?w.amount:0)} da ${partnerName(w?w.partner:'')} volta para o valor disponível.`,'Excluir',async()=>{
+  const w=wdCache.find(x=>x.id===id); if(!w) return;
+  const k=moveKind(w);
+  const text=k==='despesa'?`A despesa "${w.notes||''}" de ${brl(w.amount)} será apagada e o valor volta para o caixa.`
+    :k==='aporte'?`O investimento de ${brl(w.amount)} da ${partnerName(w.partner)} será apagado.`
+    :`A retirada de ${brl(w.amount)} da ${partnerName(w.partner)} volta para o valor disponível.`;
+  askConfirm(`Excluir ${KIND_LABEL[k].toLowerCase()}?`,text,'Excluir',async()=>{
     try{
       await api(`/api/admin/withdrawals/${id}`,{method:'DELETE'});
       closeSheet('wdSheet');
-      showToast('Retirada excluída.','info');
+      showToast('Movimentação excluída.','info');
       await reloadFinance();
     }catch(e){ if(e.code!=='auth') showToast(e.message,'error'); }
   });
 }
+
+/* ══════════════════════════════════════════════════════════
+   GRÁFICO — faturamento por mês (custo + lucro empilhados)
+══════════════════════════════════════════════════════════ */
+const CHART_COST='#C8902E', CHART_PROFIT='#188A57';
+const MONTHS_PT=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const MONTHS_FULL=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const compactBRL=new Intl.NumberFormat('pt-BR',{notation:'compact',maximumFractionDigits:1});
+
+function monthlySeries(){
+  const now=new Date();
+  const months=[];
+  for(let i=11;i>=0;i--){ const d=new Date(now.getFullYear(),now.getMonth()-i,1); months.push({key:d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'),y:d.getFullYear(),m:d.getMonth(),rev:0,cost:0,profit:0,count:0}); }
+  const map=Object.fromEntries(months.map(x=>[x.key,x]));
+  salesCache.forEach(s=>{ const k=String(s.sale_date).slice(0,7); const row=map[k]; if(!row) return; const t=saleTotals(s); row.rev+=t.rev; row.cost+=t.cost; row.profit+=t.profit; row.count++; });
+  // Remove os meses vazios do começo, mas mostra pelo menos 6
+  let first=months.findIndex(x=>x.count>0);
+  if(first<0) first=months.length-6;
+  return months.slice(Math.min(first,months.length-6));
+}
+
+function niceMax(v){
+  if(v<=0) return 1000;
+  const p=Math.pow(10,Math.floor(Math.log10(v)));
+  for(const m of [1,1.5,2,2.5,3,4,5,6,8,10]) if(m*p>=v) return m*p;
+  return 10*p;
+}
+
+function renderRevChart(){
+  const wrap=$('revChart'); if(!wrap||$('finViewSales').hidden) return;
+  const data=monthlySeries();
+  const W=Math.max(280,wrap.clientWidth-(parseFloat(getComputedStyle(wrap).paddingLeft)||0)*2), H=236;
+  const padL=44, padR=6, padT=22, padB=26;
+  const iw=W-padL-padR, ih=H-padT-padB;
+  const max=niceMax(Math.max(...data.map(d=>d.rev)));
+  const band=iw/data.length, bw=Math.min(24,Math.max(10,band*0.55));
+  const y=v=>padT+ih-(v/max)*ih;
+  const ticks=[0,max/4,max/2,max*3/4,max];
+  const nowKey=todayStr().slice(0,7);
+  const maxIdx=data.reduce((bi,d,i)=>d.rev>data[bi].rev?i:bi,0);
+  const curIdx=data.findIndex(d=>d.key===nowKey);
+  const labelIdx=new Set();
+  if(data[curIdx]&&data[curIdx].rev>0) labelIdx.add(curIdx);
+  if(data[maxIdx].rev>0&&Math.abs(maxIdx-curIdx)>1) labelIdx.add(maxIdx);
+  const roundTop=(x,yTop,w,h,r)=>{ r=Math.min(r,h,w/2); return `M${x},${yTop+h}V${yTop+r}Q${x},${yTop} ${x+r},${yTop}H${x+w-r}Q${x+w},${yTop} ${x+w},${yTop+r}V${yTop+h}Z`; };
+
+  let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Faturamento por mês, dividido em custo e lucro">`;
+  ticks.forEach(t=>{ const yy=y(t); svg+=`<line class="grid" x1="${padL}" x2="${W-padR}" y1="${yy}" y2="${yy}"/><text class="axis-t" x="${padL-8}" y="${yy+4}" text-anchor="end">${t===0?'0':compactBRL.format(t)}</text>`; });
+  data.forEach((d,i)=>{
+    const cx=padL+band*i+band/2, x=cx-bw/2;
+    const base=Math.min(d.cost,d.rev), top=Math.max(d.rev-d.cost,0);
+    const hBase=(base/max)*ih, hTop=(top/max)*ih, gap=hBase>0&&hTop>0?2:0;
+    svg+=`<g class="col" data-i="${i}">`;
+    if(hBase>0){ const yb=padT+ih-hBase; svg+= hTop>0?`<rect x="${x}" y="${yb}" width="${bw}" height="${hBase}" fill="${CHART_COST}"/>`:`<path d="${roundTop(x,yb,bw,hBase,4)}" fill="${CHART_COST}"/>`; }
+    if(hTop>0){ const yt=padT+ih-hBase-gap-hTop; svg+=`<path d="${roundTop(x,yt,bw,hTop,4)}" fill="${CHART_PROFIT}"/>`; }
+    svg+=`</g>`;
+    if(labelIdx.has(i)) svg+=`<text class="cap-t" x="${cx}" y="${y(d.rev)-7}" text-anchor="middle">${compactBRL.format(d.rev)}</text>`;
+    const showX=data.length<=8||band>=34||i%2===(data.length-1)%2;
+    if(showX) svg+=`<text class="axis-t" x="${cx}" y="${H-6}" text-anchor="middle"${d.key===nowKey?' style="fill:var(--ink);font-weight:600"':''}>${MONTHS_PT[d.m]}</text>`;
+    svg+=`<rect class="hit" data-i="${i}" x="${padL+band*i}" y="${padT-10}" width="${band}" height="${ih+10}" tabindex="0" aria-label="${MONTHS_FULL[d.m]} de ${d.y}: faturamento ${brl(d.rev)}, custo ${brl(d.cost)}, lucro ${brl(d.profit)}"/>`;
+  });
+  svg+=`<line x1="${padL}" x2="${W-padR}" y1="${padT+ih}" y2="${padT+ih}" stroke="#DCCFBF" stroke-width="1"/></svg>`;
+  wrap.innerHTML=svg+'<div class="chart-tip" id="revTip"></div>';
+
+  const total=data.reduce((a,d)=>a+d.rev,0);
+  $('revChartSub').textContent=total>0?`${data.length} meses · total de ${brl(total)}`:'ainda sem vendas lançadas';
+
+  const tip=$('revTip');
+  const show=(el)=>{
+    const i=+el.dataset.i, d=data[i];
+    wrap.querySelectorAll('.col').forEach(g=>g.classList.toggle('dim',+g.dataset.i!==i));
+    tip.innerHTML='';
+    const title=document.createElement('div'); title.className='t-title'; title.textContent=`${MONTHS_FULL[d.m]} ${d.y}`; tip.appendChild(title);
+    const row=(label,val,color,cls)=>{ const r=document.createElement('div'); r.className='t-row'+(cls?' '+cls:''); const s=document.createElement('span'); if(color){ const k=document.createElement('i'); k.style.background=color; s.appendChild(k); } s.appendChild(document.createTextNode(label)); const b=document.createElement('b'); b.textContent=val; r.append(s,b); tip.appendChild(r); };
+    row('Lucro',brl(d.profit),CHART_PROFIT); row('Custo',brl(d.cost),CHART_COST); row('Faturamento',brl(d.rev),null,'t-total');
+    const box=wrap.getBoundingClientRect(), r=el.getBoundingClientRect();
+    tip.classList.add('show');
+    // Fica ao lado da barra (à direita; à esquerda se não couber) para não cobrir o mês em foco
+    const cx=r.left-box.left+r.width/2, tw=tip.offsetWidth, off=bw/2+10;
+    let left=cx+off;
+    if(left+tw>box.width-4) left=cx-off-tw;
+    left=Math.max(4,Math.min(left,box.width-tw-4));
+    tip.style.left=left+'px'; tip.style.top='8px';
+  };
+  const hide=()=>{ tip.classList.remove('show'); wrap.querySelectorAll('.col').forEach(g=>g.classList.remove('dim')); };
+  wrap.querySelectorAll('.hit').forEach(h=>{
+    h.addEventListener('pointerenter',()=>show(h)); h.addEventListener('pointerdown',()=>show(h));
+    h.addEventListener('focus',()=>show(h)); h.addEventListener('pointerleave',hide); h.addEventListener('blur',hide);
+  });
+
+  $('revTable').innerHTML=`<table><thead><tr><th>Mês</th><th>Faturamento</th><th>Custo</th><th>Lucro</th></tr></thead><tbody>${
+    data.slice().reverse().map(d=>`<tr><td>${MONTHS_FULL[d.m]} ${d.y}</td><td>${brl(d.rev)}</td><td>${brl(d.cost)}</td><td>${brl(d.profit)}</td></tr>`).join('')}</tbody></table>`;
+}
+let _chartResize;
+window.addEventListener('resize',()=>{ clearTimeout(_chartResize); _chartResize=setTimeout(renderRevChart,150); });
 
 function periodRange(p){
   const t=todayStr();
@@ -2093,6 +2464,7 @@ function renderFinance(){
     :'<div class="empty" style="padding:1.6rem 0">Sem vendas no período.</div>';
 
   $('kReceivable').textContent=brl(debtsCache.reduce((acc,d)=>acc+debtInfo(d).remaining,0));
+  renderRevChart();
 }
 
 /* ── Sheet de venda ── */
@@ -2190,12 +2562,14 @@ async function saveSale(again){
   const btn=again?$('sAgainBtn'):$('sSaveBtn');
   busy(btn,true);
   try{
-    if(editingSaleId) await api(`/api/admin/sales/${editingSaleId}`,{method:'PUT',body:JSON.stringify(payload)});
-    else await api('/api/admin/sales',{method:'POST',body:JSON.stringify(payload)});
+    let savedSale;
+    if(editingSaleId) savedSale=await api(`/api/admin/sales/${editingSaleId}`,{method:'PUT',body:JSON.stringify(payload)});
+    else savedSale=await api('/api/admin/sales',{method:'POST',body:JSON.stringify(payload)});
     if(makeDebt){
-      await api('/api/admin/debts',{method:'POST',body:JSON.stringify({
+      await saveDebtRow(null,{
         customer_name, description:`${qty}× ${product_name}`, purchase_date:payload.sale_date,
-        due_date:$('sDue').value||null, total:qty*unit_price, payments:[], notes:payload.notes })});
+        due_date:$('sDue').value||null, total:qty*unit_price, payments:[], notes:payload.notes,
+        cost:qty*unit_cost, sale_id:savedSale&&savedSale.id });
     }
     const profit=qty*(unit_price-unit_cost);
     showToast(`Venda salva · lucro de ${brl(profit)}${makeDebt?' · notinha criada':''}`,'success');
@@ -2305,6 +2679,7 @@ function renderDebts(){
         <div class="rem"><small>${info.status==='paid'?'Quitada':'Falta'}</small><b>${brl(info.remaining)}</b></div>
       </div>
       <div class="bar"><i style="width:${info.pct.toFixed(1)}%"></i></div>
+      ${Number(d.cost)>0?`<p class="debt-desc" style="margin-top:-.4rem">Custo ${brl(d.cost)} · lucro <b style="color:var(--green);font-weight:600">${brl(info.total-Number(d.cost))}</b></p>`:''}
       ${d.notes?`<p class="debt-desc" style="margin-top:-.3rem">📝 ${esc(d.notes)}</p>`:''}
       <div class="debt-actions">
         ${info.status!=='paid'?`<button class="btn btn-green btn-sm" onclick="openPaySheet(${d.id})"><svg class="i" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Receber</button>`:''}
@@ -2338,6 +2713,7 @@ function openDebtSheet(id){
   $('dPhone').value=d?(d.customer_phone||''):'';
   $('dDesc').value=d?(d.description||''):'';
   $('dTotal').value=d?moneyVal(d.total):'';
+  $('dCost').value=d&&Number(d.cost)>0?moneyVal(d.cost):'';
   $('dEntry').value='';
   $('dEntryWrap').hidden=!!d;
   $('dPurchase').value=d?d.purchase_date:todayStr();
@@ -2346,6 +2722,7 @@ function openDebtSheet(id){
   document.querySelectorAll('#debtSheet .quick button').forEach(b=>b.classList.remove('active'));
   editingPayments=d?[...(d.payments||[])]:[];
   renderEditingPayments();
+  updateDebtPreview();
   $('dDeleteBtn').hidden=!d;
   $('dSaveBtn').textContent=d?'Salvar alterações':'Salvar notinha';
   openSheet('debtSheet');
@@ -2371,25 +2748,76 @@ async function saveDebt(){
     if(entry>total){ showToast('A entrada é maior que o total.','error'); return; }
     payments=entry?[{date:purchase_date,amount:entry}]:[];
   }
-  const payload={customer_name,customer_phone:$('dPhone').value.trim(),description:$('dDesc').value.trim(),
-    purchase_date,due_date:$('dDue').value||null,total,payments,notes:$('dNotes').value.trim()};
+  const cost=parseMoney($('dCost').value);
+  const description=$('dDesc').value.trim();
+  const notes=$('dNotes').value.trim();
+  const existing=editingDebtId?debtsCache.find(x=>x.id===editingDebtId):null;
+  const linkedSale=existing&&existing.sale_id?salesCache.find(x=>x.id===existing.sale_id):null;
+  const payload={customer_name,customer_phone:$('dPhone').value.trim(),description,
+    purchase_date,due_date:$('dDue').value||null,total,payments,notes,cost};
+  // Venda ligada no Financeiro (fiado): entra no faturamento e no lucro; o caixa só recebe quando a notinha é paga
+  const salePayload={product_name:description||`Notinha · ${customer_name}`,product_id:null,qty:1,unit_price:total,unit_cost:cost,
+    sale_date:purchase_date,payment_method:'fiado',customer_name,notes};
   const btn=$('dSaveBtn'); busy(btn,true);
+  let createdSaleId=null;
   try{
-    if(editingDebtId) await api(`/api/admin/debts/${editingDebtId}`,{method:'PUT',body:JSON.stringify(payload)});
-    else await api('/api/admin/debts',{method:'POST',body:JSON.stringify(payload)});
-    showToast(editingDebtId?'Notinha atualizada.':'Notinha salva.','success');
+    if(linkedSale){
+      await api(`/api/admin/sales/${linkedSale.id}`,{method:'PUT',body:JSON.stringify(salePayload)});
+      payload.sale_id=linkedSale.id;
+    } else if(cost>0){
+      const sale=await api('/api/admin/sales',{method:'POST',body:JSON.stringify(salePayload)});
+      createdSaleId=sale&&sale.id; payload.sale_id=createdSaleId;
+    }
+    try{
+      await saveDebtRow(editingDebtId,payload);
+    }catch(e){
+      // Desfaz a venda criada agora se a notinha não pôde ser salva
+      if(createdSaleId) await api(`/api/admin/sales/${createdSaleId}`,{method:'DELETE'}).catch(()=>{});
+      throw e;
+    }
+    const profit=total-cost;
+    showToast((editingDebtId?'Notinha atualizada':'Notinha salva')+(cost>0||linkedSale?` · lucro de ${brl(profit)} no Financeiro`:''),'success');
     closeSheet('debtSheet');
     await reloadFinance();
   }catch(e){ if(e.code!=='auth') showToast(e.message,'error'); }
   finally{ busy(btn,false); }
 }
 
+// Grava a notinha. Se o SQL de atualização ainda não foi rodado (sem colunas cost/sale_id), salva sem elas.
+async function saveDebtRow(id,payload){
+  const send=body=>id?api(`/api/admin/debts/${id}`,{method:'PUT',body:JSON.stringify(body)}):api('/api/admin/debts',{method:'POST',body:JSON.stringify(body)});
+  try{ return await send(payload); }
+  catch(e){
+    if(e.code!=='setup_update') throw e;
+    const {cost,sale_id,...rest}=payload;
+    const r=await send(rest);
+    showToast('Salvo, mas o custo da notinha só fica guardado depois de rodar o SQL de atualização no Supabase.','info');
+    return r;
+  }
+}
+
+function updateDebtPreview(){
+  const cost=parseMoney($('dCost').value), total=parseMoney($('dTotal').value);
+  const profit=total-cost, margin=total>0?profit/total*100:0;
+  $('debtPreview').hidden=!cost;
+  $('debtPreview').innerHTML=`
+    <div><small>Vendi por</small><b>${brl(total)}</b></div>
+    <div><small>Custo</small><b>${brl(cost)}</b></div>
+    <div class="p-profit ${profit<0?'neg':''}"><small>Lucro</small><b>${brl(profit)}</b><span>${total>0?margin.toFixed(0)+'% de margem':'—'}</span></div>`;
+  const ed=editingDebtId?debtsCache.find(x=>x.id===editingDebtId):null;
+  const linked=ed&&ed.sale_id&&salesCache.some(x=>x.id===ed.sale_id);
+  $('debtLinkHint').textContent=linked?'Ligada a uma venda no Financeiro: as mudanças atualizam a venda também.'
+    :cost?'A venda vai entrar no Financeiro como fiado (conta no lucro; o caixa recebe quando ela pagar).':'Informe o custo para a venda entrar no lucro do Financeiro.';
+}
+
 function deleteDebt(){
   const id=editingDebtId; if(!id) return;
   const d=debtsCache.find(x=>x.id===id);
-  askConfirm('Excluir notinha?',`A notinha de ${d?d.customer_name:'este cliente'} e todo o histórico de pagamentos serão apagados.`,'Excluir',async()=>{
+  const linked=d&&d.sale_id?salesCache.find(x=>x.id===d.sale_id):null;
+  askConfirm('Excluir notinha?',`A notinha de ${d?d.customer_name:'este cliente'} e todo o histórico de pagamentos serão apagados.${linked?' A venda ligada no Financeiro também será excluída.':''}`,'Excluir',async()=>{
     try{
       await api(`/api/admin/debts/${id}`,{method:'DELETE'});
+      if(linked) await api(`/api/admin/sales/${linked.id}`,{method:'DELETE'}).catch(()=>{});
       closeSheet('debtSheet');
       showToast('Notinha excluída.','info');
       await reloadFinance();
@@ -2782,7 +3210,14 @@ fetchAndCacheProducts().then(()=>{
 
 // Acesso admin via URL: loja.html#admin-alluri
 if(window.location.hash === '#admin-alluri') enterAdmin();
-window.addEventListener('hashchange',()=>{ if(window.location.hash==='#admin-alluri') enterAdmin(); });
+// Voltar/avançar do navegador: com #admin-alluri abre o painel, sem ele mostra a loja
+function syncViewWithUrl(){
+  const inAdmin=$('adminPanel').style.display==='block'||$('adminLogin').style.display==='block';
+  if(location.hash===ADMIN_HASH){ if(!inAdmin) enterAdmin(); }
+  else if(inAdmin) renderStoreView();
+}
+window.addEventListener('popstate',syncViewWithUrl);
+window.addEventListener('hashchange',syncViewWithUrl);
 
 // Acesso escondido: 5 toques seguidos no "© 2026 Alluri" do rodapé
 (function(){

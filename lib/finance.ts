@@ -71,7 +71,7 @@ export function sanitizeDebt(b: Record<string, unknown>) {
       return { date: date(o.date) ?? today(), amount: money(o.amount) }
     })
     .filter((p) => p.amount > 0)
-  return {
+  const row: Record<string, unknown> = {
     customer_name,
     customer_phone: str(b.customer_phone, 30),
     description: str(b.description, 1000),
@@ -81,21 +81,41 @@ export function sanitizeDebt(b: Record<string, unknown>) {
     payments,
     notes: str(b.notes, 1000),
   }
+  // Colunas novas (supabase/atualizacao.sql): só envia quando usadas, para continuar
+  // funcionando mesmo antes de o SQL de atualização ser rodado
+  const cost = money(b.cost)
+  const saleId = Number(b.sale_id)
+  if (cost > 0 || b.cost === 0 || b.cost === '0') row.cost = cost
+  if (Number.isInteger(saleId) && saleId > 0) row.sale_id = saleId
+  else if (b.sale_id === null && 'sale_id' in b) row.sale_id = null
+  return row
 }
 
 export const PARTNERS = ['brenda', 'anna']
 
+// Movimentações do caixa: retirada de sócia, aporte (sócia investiu do próprio bolso) ou despesa da empresa
+export const MOVE_KINDS = ['retirada', 'aporte', 'despesa']
+
 export function sanitizeWithdrawal(b: Record<string, unknown>) {
+  const kind = str(b.kind, 20).toLowerCase() || 'retirada'
+  if (!MOVE_KINDS.includes(kind)) throw new ValidationError('Tipo de movimentação inválido.')
   const partner = str(b.partner, 20).toLowerCase()
-  if (!PARTNERS.includes(partner)) throw new ValidationError('Escolha a sócia.')
+  if (kind !== 'despesa' && !PARTNERS.includes(partner)) throw new ValidationError('Escolha a sócia.')
   const amount = money(b.amount)
-  if (!amount) throw new ValidationError('Informe o valor da retirada.')
-  return {
-    partner,
+  if (!amount) throw new ValidationError('Informe o valor.')
+  const notes = str(b.notes, 1000)
+  if (kind === 'despesa' && !notes) throw new ValidationError('Descreva a despesa.')
+  const row: Record<string, unknown> = {
+    partner: kind === 'despesa' ? null : partner,
     amount,
     withdrawal_date: date(b.withdrawal_date) ?? today(),
-    notes: str(b.notes, 1000),
+    notes,
   }
+  // "retirada" é o padrão da coluna; só envia o tipo quando é aporte/despesa,
+  // para retiradas funcionarem mesmo antes do SQL de atualização
+  // (kind_explicit: ao editar algo que era aporte/despesa e virou retirada, o tipo precisa ser gravado)
+  if (kind !== 'retirada' || b.kind_explicit === true) row.kind = kind
+  return row
 }
 
 export function parseId(raw: string): number {
@@ -166,6 +186,13 @@ export function errorResponse(err: unknown, tag: string) {
     return NextResponse.json({ error: err.message }, { status: 400 })
   }
   const msg = err instanceof Error ? err.message : String(err)
+  // Coluna nova ainda não criada (falta rodar supabase/caixa.sql) ou restrição antiga
+  if (/PGRST204|Could not find the '.*' column|column .* does not exist|42703|withdrawals_partner_check|23502/i.test(msg)) {
+    return NextResponse.json(
+      { error: 'Falta rodar o SQL de atualização no Supabase (supabase/atualizacao.sql).', code: 'setup_update' },
+      { status: 503 },
+    )
+  }
   if (/PGRST205|42P01|does not exist|Could not find the table/i.test(msg)) {
     return NextResponse.json(
       { error: 'As tabelas do financeiro ainda não foram criadas no Supabase.', code: 'setup' },
